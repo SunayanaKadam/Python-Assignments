@@ -1,21 +1,48 @@
-# Python is called a dynamically typed language. explin this with a short code example
-#Python is a Dynamically Typed Language
-#  In Python, you don't need to declare the type of a variable while creating it.
-# The type is automatically assigned during runtime based on the value assigned.
-# You can even change the type of a variable by assigning a new value of different type.
-# Dynamic Typing Means:
-# Variable type can change any time.
-# Type safety is ensured during execution, not while writing code.
+# write a program that accepts two number from user and print their:
+# Addition
 
+print("Enter first number: ")
+No1 = int(input())
 
-a = 10
-print(a)
-print(type(a))
+print("Enter second number: ")
+No2 =int(input())
 
-a = 10.5
-print(a)
-print(type(a))
+Ans = No1 + No2
 
-a = "Sunayana"
-print(a)
-print(type(a))
+print("Addition is: ", Ans)
+
+# Subtraction
+
+print("Enter first number: ")
+No1 = int(input())
+
+print("Enter second number: ")
+No2 =int(input())
+
+Ans = No1 - No2
+
+print("Subtraction is: ", Ans)
+
+# Multiplication
+
+print("Enter first number: ")
+No1 = int(input())
+
+print("Enter second number: ")
+No2 =int(input())
+
+Ans = No1 * No2
+
+print("Multiplication is: ", Ans)
+
+# Division
+
+print("Enter first number: ")
+No1 = int(input())
+
+print("Enter second number: ")
+No2 =int(input())
+
+Ans = No1 / No2
+
+print("Division is: ", Ans)
